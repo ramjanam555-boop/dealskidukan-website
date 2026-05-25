@@ -90,7 +90,7 @@ export default function HomePage() {
                 Join Telegram Channel
               </a>
               <a
-                href="https://whatsapp.com/channel/0029Vaexample"
+                href="https://whatsapp.com/channel/0029VbBpW458vd1Spywxq82I"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 bg-green-500 hover:bg-green-600 text-white font-semibold px-6 py-3 rounded-xl transition-all shadow-lg shadow-green-500/20 hover:shadow-green-500/30 hover:-translate-y-0.5"
@@ -200,7 +200,7 @@ export default function HomePage() {
               Join on Telegram
             </a>
             <a
-              href="https://whatsapp.com/channel/0029Vaexample"
+              href="https://whatsapp.com/channel/0029VbBpW458vd1Spywxq82I"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-white hover:bg-gray-100 text-green-700 font-semibold px-8 py-3.5 rounded-xl transition-all shadow-lg hover:shadow-xl hover:-translate-y-0.5"

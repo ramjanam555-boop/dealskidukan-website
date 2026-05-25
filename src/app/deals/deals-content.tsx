@@ -292,7 +292,7 @@ export default function DealsContent() {
               Telegram
             </a>
             <a
-              href="https://whatsapp.com/channel/0029Vaexample"
+              href="https://whatsapp.com/channel/0029VbBpW458vd1Spywxq82I"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 bg-green-500 hover:bg-green-600 text-white text-sm font-medium px-4 py-2 rounded-lg transition-colors"

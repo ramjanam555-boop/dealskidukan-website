@@ -104,7 +104,7 @@ export default function Footer() {
                 Telegram Channel
               </a>
               <a
-                href="https://whatsapp.com/channel/0029Vaexample"
+                href="https://whatsapp.com/channel/0029VbBpW458vd1Spywxq82I"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-2 bg-green-600 hover:bg-green-500 text-white text-sm font-medium px-4 py-2.5 rounded-lg transition-all w-fit"

@@ -25,7 +25,7 @@ export default function FloatingWidgets() {
 
       {/* WhatsApp */}
       <a
-        href="https://whatsapp.com/channel/0029Vaexample"
+        href="https://whatsapp.com/channel/0029VbBpW458vd1Spywxq82I"
         target="_blank"
         rel="noopener noreferrer"
         className="group relative flex items-center justify-center w-14 h-14 bg-green-500 hover:bg-green-600 text-white rounded-full shadow-lg shadow-green-300/50 hover:shadow-xl hover:scale-110 transition-all duration-300"
